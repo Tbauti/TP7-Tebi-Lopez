@@ -1,0 +1,47 @@
+body{
+    display: flex;
+}
+
+.bg{
+    border-radius: 10px;
+    margin-left: 73px;
+}
+
+.blistar{
+    border-radius: 10px;
+}
+.bbus{
+    border-radius: 10px;
+}
+
+.ccrear{
+    border: solid; color: rgb(0, 0, 0);
+    border-radius: 10px;
+    width: 210px;
+    margin-left: 250px;
+    margin-top: 100px;
+}
+
+.llistar{
+    border: solid; color: rgb(0, 0, 0);
+    border-radius: 10px;
+    width: 222px;
+    height: 300px;
+    margin-left: 250px;
+    margin-top: 100px;
+}
+
+.bbuscar{
+    border: solid; color: rgb(0, 0, 0);
+    border-radius: 10px;
+    width: 270px;
+    height: 300px;
+    margin-left: 250px;
+    margin-top: 100px;
+}
+
+.buttons{
+    color: firebrick;
+    border-radius: 10px;
+    width: 90px;
+}

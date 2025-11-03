@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Gestor de Estudiantes</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+	<h2 style="text-align:center; color:firebrick;">📘 Gestor de Estudiantes</h2>
+
+	<div class="nav">
+		<button onclick="crear()" class="buttons">Crear</button>
+		<button onclick="listar()" class="buttons">Listar</button>
+		<button onclick="buscar()" class="buttons">Buscar</button>
+	</div>
+
+	<div id="crear" class="ccrear" style="display:none;">
+		<h3>Nuevo estudiante</h3>
+
+		<input type="text" id="nombre" placeholder="Nombre">
+		<input type="text" id="apellido" placeholder="Apellido"><br>
+
+		<select id="curso">
+			<option value="1A">1° A</option>
+			<option value="2A">2° A</option>
+			<option value="3A">3° A</option>
+		</select><br>
+
+		<input type="number" id="n1" placeholder="Nota 1">
+		<input type="number" id="n2" placeholder="Nota 2">
+		<input type="number" id="n3" placeholder="Nota 3"><br>
+
+		<button onclick="enviar()" class="bg">Guardar</button>
+	</div>
+
+	<div id="listar" class="llistar" style="display:none;">
+		<h3>Lista de estudiantes</h3>
+	</div>
+
+	<div id="buscar" class="bbuscar" style="display:none;">
+		<h3>Buscar</h3>
+		<p>
+		
+		</p>
+	</div>
+
+	<script src="script.js"></script>
+</body>
+</html>
